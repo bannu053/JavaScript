@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="app.js" defer></script>
+
+    <!-- defer the browser: “Download this JavaScript now, but run it later — after the HTML is fully loaded. -->
+
+</head>
+<style>
+    p{
+        font-size: large;
+        
+    }
+    .one{
+        background-color: brown;
+        /* color: white; */
+    }
+    .two{
+       color: blue;
+       letter-spacing: 10px; 
+    }
+</style>
+<body>
+     <h1>DOM : </h1>
+     <p>Document Object Model => we can manipulate html elements</p>
+     <p>Here browser converts html file into Dom Tree</p>
+
+     <ul class="fruits">
+        <li id="l1">Apple</li>
+        <li id="l2">Watermelon</li>
+        <li id="l3">Coconut</li>
+        <li id="l4">Banana</li>
+
+     </ul>
+      <ul class="veggies">
+        <li id="v1">Bitter guard</li>
+        <li id="v2">tomato</li>
+        <li id="v3">potato</li>
+        <li id="v4">bottle guard</li>
+
+     </ul>
+      <ul class="egg">
+        <li id="e 1">boiled egg</li>
+        <li id="e2">omlette</li>
+        <li id="e3">egg bhruji</li>
+        <li id="e4">egg curry</li>
+
+     </ul>
+
+    <h1>DOM Selectors:</h1>
+    <ul>
+        <li>getElementsByTagName</li>
+        <li>getElementsByClassName</li>
+        <li>getElementById</li>
+        <li>querySelector</li>
+        <li>querySelectorAll</li>
+
+    </ul>
+ <h1>Html collection vs Node list</h1>
+ <p>html collection => collection of html elements without including text(spaces)</p>
+ <p>Node List => collection of html elements with including text(spaces)</p>
+<h1>Dom manipulation methods:</h1>
+<ul>
+    <li><strong>createElement</strong>: Document.createElement(tagName)</li>
+    <li><strong>setAttribute</strong></li>
+    <li><strong>getAttribute</strong></li>
+
+    <li><strong>appendChild</strong>: in appendChild we can pass only one child but  </li>
+    <li><strong>append</strong>: in append we can append multiple childs</li>
+    <li><strong>replaceChild</strong></li>
+    <li><strong>removeChild</strong></li>
+    <li><strong>insertBefore</strong></li>
+    <li><strong>prepend</strong></li>
+    <li>to append into body then document.body.append()</li>
+</ul>
+
+<ul id="health">
+        <li id="h1">Apple</li>
+        <li id="h2">Watermelon</li>
+        <li id="h3">Coconut</li>
+        <li id="h4">Banana</li>
+
+     </ul>
+      <ul id="vegtables">
+        <li id="t1">Bitter guard</li>
+        <li id="t2">tomato</li>
+        <li id="t3">potato</li>
+        <li id="t4">bottle guard</li>
+
+     </ul>
+      <ul id="menu">
+        <li id="m1">boiled egg</li>
+        <li id="m2">omlette</li>
+        <li id="m3">egg bhruji</li>
+        <li id="m4">egg curry</li>
+
+     </ul> 
+     <p>Dynamically adding content:</p>
+     <ul>
+        <li>innerHTML: </li>
+        <li>innerText: </li>
+        <li>textContent: </li>
+     </ul>
+
+     <h1 id="sample1">how to add css for a particular tag:</h1>
+     <p id="sample2">through class we can do it easily , there are 2 ways:</p>
+     <p>className vs classList</p>
+     <p>in className we can add only one css file but in classList we can add multiple css files.</p>
+     <p>classList methods: add,remove,contains,toggle</p>
+</body>
+</html> 

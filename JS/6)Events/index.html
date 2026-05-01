@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="app.js" defer></script>
+</head>
+<style>
+    p,li{ 
+        font-size: large;
+    }
+</style>
+<body>
+   <h1>EVENTS :</h1>
+    <ul>
+        <li><strong>Pointer events:</strong>
+            <ul>
+                <li>onclick:</li>
+            </ul>
+        </li>
+
+        <li><strong>Mouse events:</strong>
+            <ul>
+                <li>ondblclick:</li>
+                <li>mouseover:</li>
+                <li>mouseout:</li>
+                <li>mouseup</li>
+                <li>mousedown</li>
+           </ul>
+        </li>
+
+
+        <li><strong>Keyboard events:</strong>
+         <ul>
+                <li>keypress:</li>
+                <li>keyup:</li>
+                <li>keydown:</li>
+              
+           </ul></li>
+
+
+        <li><strong>Window events:</strong>
+         <ul>
+                <li>load:</li>
+                <li>scroll:</li>
+                <li>resize:</li>
+              
+           </ul></li>
+
+
+        <li><strong>Focus events:</strong>
+         <ul>
+                <li>focus:</li>
+                <li>blur:</li>
+                
+              
+           </ul></li>
+        
+
+    </ul>
+<br> <br>
+
+    <p><strong>event can be written in 2 ways:</strong></p>
+    <p>1. normal function method: we use event attribute</p>
+    <p>2. addEventListener Method:</p>
+
+<button onclick="a(event)">onclick</button>
+
+<p>Event object : it will give the complete information about that event</p>
+
+<button id="btn">using addEventListener</button>
+
+<p>to know the difference between addEventListener and onclick function method:</p>
+
+<button onclick = 'add()'>onclivk</button> 
+<p> now this is overriding the 1st function </p>
+
+<button id="btn1">using addEventListener</button>
+
+<p><strong>Event options:</strong> it will control the event behaviour </p>
+<button id="btn2">addEventListener once option</button>
+
+</body>
+</html>  

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="app.js" defer></script>
+</head>
+<style>
+    p,li{
+        font-size: large;
+    }
+    #parent{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #card{
+       width: 180px;
+        border: 1px solid;
+        padding: 8px;
+        margin: 5px;
+        border-radius: 10px;
+        text-align: center;  
+    }
+    #search{
+        padding: 16px;
+        width: 600px;
+        border-radius: 10px;
+    }
+</style>
+<body>
+
+ <input id="search" type="text" oninput="search_filtering()">
+ <p>onimput event: whatever u type in the search box it will filter</p>
+ <h2>cart <sup id="cart_total">0</sup></h2>
+ <h2>total bill: <span id="total_bill">0</span></h2>
+
+    <div id="parent">
+  
+    </div>
+</body>
+
+</html>
